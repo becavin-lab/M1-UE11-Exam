@@ -1,0 +1,88 @@
+Species	Genus	Order	Vore	BodyWt	BrainWt	TotalSleep	LifeSpan	Predation	Danger
+African elephant	Loxodonta	Proboscidea	herbi	6654	5712	3.3	38.6	3	3
+African giant pouched rat	Cricetomys	Rodentia	omni	1	6.6	8.3	4.5	3	3
+African striped mouse	Rhabdomys	Rodentia	omni	0.044	0	8.7			
+Arctic fox	Vulpes	Carnivora	carni	3.38	44.5	12.5	14	1	1
+Arctic ground squirrel	Spermophilus	Rodentia	herbi	0.92	5.7	16.6		5	3
+Asian elephant	Elephas	Proboscidea	herbi	2547	4603	3.9	69	3	4
+Baboon	Papio	Primates	omni	25.235	180	9.4	27	4	4
+Big brown bat	Eptesicus	Chiroptera	insecti	0.023	0.3	19.7	19	1	1
+Bottle-nosed dolphin	Tursiops	Cetacea	carni	173.33	0	5.2			
+Brazilian tapir	Tapirus	Perissodactyla	herbi	207.501	169	4.4	30.4	4	4
+Caspian seal	Phoca	Carnivora	carni	86	0	3.5			
+Cheetah	Acinonyx	Carnivora	carni	50	0	12.1			
+Chimpanzee	Pan	Primates	omni	52.2	440	9.7	50	1	1
+Chinchilla	Chinchilla	Rodentia	herbi	0.42	6.4	12.5	7	5	4
+Common porpoise	Phocoena	Cetacea	carni	53.18	0	5.6			
+Cotton rat	Sigmodon	Rodentia	herbi	0.148	1.18	11.3			
+Cow	Bos	Artiodactyla	herbi	600	423	4	30	5	5
+Deer mouse	Peromyscus	Rodentia	herbi	0.021	0	11.5			
+Degu	Octodon	Rodentia	herbi	0.21	0	7.7			
+Desert hedgehog	Paraechinus	Erinaceomorpha	insecti	0.55	2.4	10.3		2	2
+Dog	Canis	Carnivora	carni	14	70	10.1			
+Domestic cat	Felis	Carnivora	carni	3.3	25.6	12.5	28	1	1
+Donkey	Equus	Perissodactyla	herbi	187	419	3.1	40	5	5
+Eastern american chipmunk	Tamias	Rodentia	herbi	0.112	0	15.8			
+Eastern american mole	Scalopus	Soricomorpha	insecti	0.075	1.2	8.4	3.5	1	1
+European hedgehog	Erinaceus	Erinaceomorpha	omni	0.77	3.5	10.1	6	2	2
+Galago	Galago	Primates	omni	0.2	5	9.8	10.4	2	2
+Genet	Genetta	Carnivora	carni	2	17.5	6.3	34	1	1
+Giant armadillo	Priodontes	Cingulata	insecti	60	81	18.1	7	1	1
+Giraffe	Giraffa	Artiodactyla	herbi	899.995	680	1.9	28	5	5
+Goat	Capri	Artiodactyla	herbi	33.5	115	5.3	20	5	5
+Golden hamster	Mesocricetus	Rodentia	herbi	0.12	1	14.3	3.9	3	2
+Golden-mantled ground squirrel	Spermophilus	Rodentia	herbi	0.205	4	15.9	9	5	3
+Gorilla	Gorilla	Primates	herbi	207	406	12	39.3	1	1
+Gray hyrax	Heterohyrax	Hyracoidea	herbi	2.625	12.27	6.3			
+Gray seal	Haliochoerus	Carnivora	carni	85	325	6.2	41	1	1
+Gray wolf	Canis	Carnivora	carni	36.33	119.5	13	16.2	1	1
+Greater short-tailed shrew	Blarina	Soricomorpha	omni	0.019	0.29	14.9			
+Guinea pig	Cavis	Rodentia	herbi	0.728	5.5	9.4	7.6	5	4
+Horse	Equus	Perissodactyla	herbi	521	655	2.9	46	5	5
+House mouse	Mus	Rodentia	herbi	0.022	0.4	12.5	3.2	4	3
+Human	Homo	Primates	omni	62	1320	8	100	1	1
+Jaguar	Panthera	Carnivora	carni	100	157	10.4	22.4	1	1
+Laboratory rat	Rattus	Rodentia	herbi	0.32	1.9	13	4.7	3	3
+Lesser short-tailed shrew	Cryptotis	Soricomorpha	omni	0.005	0.14	9.1	2.6	5	4
+Lion	Panthera	Carnivora	carni	161.499	0	13.5			
+Little brown bat	Myotis	Chiroptera	insecti	0.01	0.25	19.9	24	1	1
+Long-nosed armadillo	Dasypus	Cingulata	carni	3.5	10.8	17.4	6.5	2	1
+Macaque	Macaca	Primates	omni	6.8	179	10.1	29	2	2
+Mole rat	Spalax	Rodentia	insecti	0.122	3	10.6		2	1
+Mongolian gerbil	Meriones	Rodentia	herbi	0.053	0	14.2			
+Mongoose lemur	Lemur	Primates	herbi	1.67	0	9.5			
+Mountain beaver	Aplodontia	Rodentia	herbi	1.35	8.1	14.4		3	3
+Musk shrew	Suncus	Soricomorpha	insecti	0.048	0.33	12.8	2	4	3
+North American Opossum	Didelphis	Didelphimorphia	omni	1.7	6.3	18	5	2	1
+Northern fur seal	Callorhinus	Carnivora	carni	20.49	0	8.7			
+Northern grasshopper mouse	Onychomys	Rodentia	carni	0.028	0	14.5			
+Owl monkey	Aotus	Primates	omni	0.48	15.5	17	12	2	2
+Patas monkey	Erythrocebus	Primates	omni	10	115	10.9	20.2	4	4
+Phalanger	Phalanger	Diprotodontia	herbi	1.62	11.4	13.7	13	2	2
+Pig	Sus	Artiodactyla	omni	86.25	180	9.1	27	4	4
+Pilot whale	Globicephalus	Cetacea	carni	800	0	2.7			
+Potoroo	Potorous	Diprotodontia	herbi	1.1	0	11.1			
+Potto	Perodicticus	Primates	omni	1.1	0	11			
+Rabbit	Oryctolagus	Lagomorpha	herbi	2.5	12.1	8.4	18	5	5
+Raccoon	Procyon	Carnivora	carni	4.288	39.2	12.5	13.7	2	2
+Red fox	Vulpes	Carnivora	carni	4.23	50.4	9.8	9.8	1	1
+Rock hyrax	Procavia	Hyracoidea	herbi	3.6	21	5.4	6	3	3
+Roe deer	Capreolus	Artiodactyla	herbi	14.8	98.2	3	17	5	5
+Round-tailed muskrat	Neofiber	Rodentia	herbi	0.266	0	14.6			
+Sheep	Ovis	Artiodactyla	herbi	55.5	175	3.8	20	5	5
+Short-nosed echidna	Tachyglossus	Monotremata	insecti	4.5	25	8.6	50	2	2
+Slow loris	Nyctibeus	Primates	carni	1.4	12.5	11	12.7	2	2
+Squirrel monkey	Saimiri	Primates	omni	0.743	20	9.6			
+Star-nosed mole	Condylura	Soricomorpha	omni	0.06	1	10.3	3.5	3	2
+Tenrec	Tenrec	Afrosoricida	omni	0.9	2.6	15.6	4.5	2	2
+Thick-tailed opposum	Lutreolina	Didelphimorphia	carni	0.37	0	19.4			
+Thirteen-lined ground squirrel	Spermophilus	Rodentia	herbi	0.101	4	13.8			
+Three-toed sloth	Bradypus	Pilosa	herbi	3.85	0	14.4			
+Tiger	Panthera	Carnivora	carni	162.564	0	15.8			
+Tree hyrax	Dendrohyrax	Hyracoidea	herbi	2.95	12.3	5.3	7.5	3	3
+Tree shrew	Tupaia	Scandentia	omni	0.104	2.5	8.9	2.3	3	2
+Vervet	Cercopithecus	Primates	omni	4.75	58	10	24	4	4
+Vesper mouse	Calomys	Rodentia	herbi	0.045	0	7			
+Vole 	Microtus	Rodentia	herbi	0.035	0	12.8			
+Water opossum	Chironectes	Didelphimorphia	carni	3.5	3.9	19.4	3	2	1
+Western american chipmunk	Eutamias	Rodentia	herbi	0.071	0	14.9			
